@@ -1,0 +1,34 @@
+import Link from "next/link";
+
+export default function Footer() {
+    return (
+        <footer className="bg-gray-900 text-white py-8 mt-12">
+            <div className="container mx-auto px-4">
+                <div className="flex flex-col md:flex-row justify-between items-center">
+                    <div className="mb-4 md:mb-0">
+                        <Link href="/" className="flex items-center gap-2">
+                            <div className="w-10 h-10 bg-red-600 rounded-md flex items-center justify-center">
+                                <span className="text-white font-bold text-xl">हि</span>
+                            </div>
+                            <span className="text-2xl font-bold text-red-600" style={{ fontFamily: 'serif' }}>
+                                हिन्दुस्तान
+                            </span>
+                        </Link>
+                        <p className="text-sm text-gray-400 mt-2">
+                            Your trusted source for the latest news.
+                        </p>
+                    </div>
+                    <div className="flex space-x-6 text-sm text-gray-400">
+                        <Link href="/about" className="hover:text-white">About Us</Link>
+                        <Link href="/contact" className="hover:text-white">Contact</Link>
+                        <Link href="/privacy" className="hover:text-white">Privacy Policy</Link>
+                        <Link href="/terms" className="hover:text-white">Terms of Service</Link>
+                    </div>
+                </div>
+                <div className="border-t border-gray-800 mt-8 pt-8 text-center text-xs text-gray-500">
+                    &copy; {new Date().getFullYear()} Hindustan News Replica AST. All rights reserved.
+                </div>
+            </div>
+        </footer>
+    );
+}
